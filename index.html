@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profit Planet Dashboard</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; margin: 0; background-color: #f0f2f5; color: #333; padding-bottom: 80px; }
+        .header { background: #fff; padding: 15px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ddd; }
+        .profile-section { display: flex; align-items: center; gap: 10px; }
+        .profile-pic { width: 40px; height: 40px; background: #ddd; border-radius: 50%; }
+        
+        .balance-card { background: linear-gradient(135deg, #2d72d9, #4facfe); color: white; margin: 15px; padding: 30px; border-radius: 20px; text-align: center; box-shadow: 0 10px 20px rgba(45, 114, 217, 0.2); }
+        .balance-card h2 { font-size: 35px; margin: 10px 0; }
+        
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 15px; }
+        .stat-item { background: white; padding: 15px; border-radius: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .stat-item b { display: block; font-size: 20px; margin-top: 5px; }
+
+        .nav-bar { position: fixed; bottom: 0; width: 100%; background: white; display: flex; justify-content: space-around; padding: 10px 0; border-top: 1px solid #eee; }
+        .nav-btn { text-align: center; text-decoration: none; color: #777; font-size: 12px; flex: 1; }
+        .nav-btn.active { color: #2d72d9; font-weight: bold; }
+        .nav-btn span { font-size: 22px; display: block; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="profile-section">
+        <div class="profile-pic"></div>
+        <b>Normal ✓</b>
+    </div>
+    <span>🔔</span>
+</div>
+
+<div class="balance-card">
+    <p>মোট ব্যালেন্স</p>
+    <h2>৳ ২০৭১.০০</h2>
+</div>
+
+<div class="stats-grid">
+    <div class="stat-item">⚡ মোট টাস্ক <b>৪</b></div>
+    <div class="stat-item">👥 মোট রেফার <b>১১</b></div>
+    <div class="stat-item">📺 বিজ্ঞাপন দেখা <b>০</b></div>
+    <div class="stat-item">💰 বোনাস <b>৳ ০.০০</b></div>
+</div>
+
+<div class="nav-bar">
+    <a href="#" class="nav-btn active"><span>🏠</span>হোম</a>
+    <a href="#" class="nav-btn"><span>📋</span>কাজ</a>
+    <a href="#" class="nav-btn"><span>🎧</span>সাপোর্ট</a>
+    <a href="#" class="nav-btn"><span>👫</span>রেফার</a>
+    <a href="#" class="nav-btn"><span>💳</span>ওয়ালেট</a>
+</div>
+
+</body>
+</html>
